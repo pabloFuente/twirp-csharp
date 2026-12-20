@@ -13,7 +13,7 @@
 
   <ItemGroup>
     <!-- At least as new as the protoc that generates the messages (PROTOC_VERSION in ci.yml) -->
-    <PackageReference Include="Google.Protobuf" Version="3.36.2" />
+    <PackageReference Include="Google.Protobuf" Version="3.37.0" />
   </ItemGroup>
 
   <ItemGroup>
